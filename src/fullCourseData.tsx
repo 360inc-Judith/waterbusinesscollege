@@ -139,7 +139,7 @@ export const fullCourses: Course[] = [
     description:
       "Learn the seven laws of exponents and how to solve equations with x in the exponent, with optional water-sector applications.",
     price: "R250.00",
-    link: "https://portal.waterbusinesscollege.co.za/courses/introduction-to-exponents",
+    link: buildPortalPurchaseLink(11378),
     category: "Foundational Courses",
   },
   {
