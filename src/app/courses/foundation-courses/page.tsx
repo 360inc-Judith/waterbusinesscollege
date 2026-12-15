@@ -85,6 +85,24 @@ const mockCourses = [
     imageUrl: "/images/courses/descriptiveStats.png",
     href: "/courses/modules/foundation-intro-to-statistics",
   },
+  {
+    title: "Intro to Exponents",
+    description: (
+      <>
+        <p>
+          Learn the seven laws of exponents and how to solve equations with x in
+          the exponent, with optional water-sector applications. Essential for
+          mid-level scholars (ages 16–18): exponents are a gateway skill for
+          maths, science and technical studies, so mastering them lifts marks
+          and confidence. Worked examples, practice problems and a quiz build
+          mastery. Also ideal for young water technicians, operators and
+          returning adult learners. Study anytime, at your own pace.
+        </p>
+      </>
+    ),
+    imageUrl: "/images/courses/intro-to-exponents.png",
+    href: "/courses/modules/foundation-intro-to-exponents",
+  },
 ];
 
 export default function FoundationCourses() {

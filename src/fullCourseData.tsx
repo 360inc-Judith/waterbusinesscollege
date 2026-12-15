@@ -134,6 +134,23 @@ export const fullCourses: Course[] = [
     requiresStudentDiscountApplication: true,
   },
   {
+    title: "Intro to Exponents",
+    image: "/images/courses/introToExponents.png",
+    description:
+      "Learn the seven laws of exponents and how to solve equations with x in the exponent, with optional water-sector applications.",
+    price: "R250.00",
+    link: "https://portal.waterbusinesscollege.co.za/courses/introduction-to-exponents",
+    category: "Foundational Courses",
+  },
+  {
+    title: "Intro to Exponents – Student",
+    image: "/images/courses/introToExponents.png",
+    description: "Student",
+    price: "R50.00",
+    category: "Foundational Courses",
+    requiresStudentDiscountApplication: true,
+  },
+  {
     title: "Surface Water Management On Mines",
     image: "/images/courses/surfacewater.png",
     description: "",
